@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "493617232582",
+    "project_id": "staffup-90da6",
+    "storage_bucket": "staffup-90da6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493617232582:android:5e4fd08b77a2f24563b5c7",
+        "android_client_info": {
+          "package_name": "com.example.staff_up"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "493617232582-cgs5fhji5loolaap9a1lnrsd7vnagf0f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_AaPGtGwhejcPi6XtkDhnUdFaTgLLymc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "493617232582-cgs5fhji5loolaap9a1lnrsd7vnagf0f.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "493617232582-efvthna5tru3qqvhvg4s2duh608s7usu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.staffUp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493617232582:android:63cbefca78d5ff3263b5c7",
+        "android_client_info": {
+          "package_name": "com.example.staffup_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "493617232582-cgs5fhji5loolaap9a1lnrsd7vnagf0f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_AaPGtGwhejcPi6XtkDhnUdFaTgLLymc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "493617232582-cgs5fhji5loolaap9a1lnrsd7vnagf0f.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "493617232582-efvthna5tru3qqvhvg4s2duh608s7usu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.staffUp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
